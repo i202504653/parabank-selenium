@@ -19,4 +19,7 @@ public class AbrirCuentaPage {
 
     public static final Target NUEVO_NUMERO_CUENTA = Target.the("número de la nueva cuenta creada")
             .located(By.id("newAccountId"));
+
+    public static final Target OPCION_CUENTA_ORIGEN_CARGADA = Target.the("opción de cuenta origen cargada")
+            .located(By.xpath("//select[@id='fromAccountId']/option[normalize-space()!='']"));
 }
