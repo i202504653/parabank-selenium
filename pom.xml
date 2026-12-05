@@ -126,7 +126,7 @@
                         <include>**/CucumberTestSuite.java</include>
                     </includes>
                     <!-- Consola en UTF-8 y sin el aviso de CDP de Selenium -->
-                    <argLine>-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.util.logging.config.file=${project.basedir}/src/test/resources/logging.properties</argLine>
+                    <argLine>-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Djava.util.logging.config.file="${project.basedir}/src/test/resources/logging.properties"</argLine>
                 </configuration>
                 <executions>
                     <execution>
