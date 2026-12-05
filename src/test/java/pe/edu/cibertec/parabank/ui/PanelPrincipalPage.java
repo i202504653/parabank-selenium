@@ -21,4 +21,7 @@ public class PanelPrincipalPage {
         return Target.the("saldo de la cuenta " + numeroCuenta)
                 .located(By.xpath("//table[@id='accountTable']//a[normalize-space()='" + numeroCuenta + "']/ancestor::tr/td[2]"));
     }
+
+    public static final Target ENLACE_BILL_PAY = Target.the("enlace Bill Pay")
+            .located(By.linkText("Bill Pay"));
 }
